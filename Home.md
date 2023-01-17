@@ -1,3 +1,5 @@
+SETUP DNS SEB
+
 Tech Journal!
 
 Week 1 
