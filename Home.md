@@ -40,7 +40,7 @@ set nat source rule 10 source address 10.0.5.0/24
 
 set nat source rule 10 translation address masquerade
 
-Configuring fw01 for DNS forwarding
+Configuring VYOS for DNS forwarding
 
 set service dns forwarding listen-address 10.0.5.2
 
