@@ -50,3 +50,28 @@ set service dns forwarding allow-from 10.0.5.2
 
 Configuration for PORT FORWARDING
 
+vyos@vyos#  set nat destination rule 100 description "Port Forwarding
+
+vyos@vyos#  set nat destination rule 100 destination address 10.0.5.100
+
+vyos@vyos#  set nat destination rule 100 destination port 80
+
+vyos@vyos#  set nat destination rule 100 inbound-interface eth0
+
+vyos@vyos#  set nat destination rule 100 protocol tcp
+
+vyos@vyos#  set nat destination rule 100 translation address 10.0.17.26
+
+vyos@vyos#  set nat destination rule 100 translation port 80
+
+Configuration for VRRP
+
+
+set high-availability vrrp group vyos address '10.0.5.1'
+
+set high-availability vrrp group vyos interface 'eth1'
+
+set high-availability vrrp group int priority '100' (Priority is set based on which one is the master)
+
+set high-availability vrrp group int vrid '10' (Make sure these are the same 
+
