@@ -47,3 +47,6 @@ Configuring VYOS for DNS forwarding
 set service dns forwarding listen-address 10.0.5.2
 
 set service dns forwarding allow-from 10.0.5.2
+
+Configuration for PORT FORWARDING
+
