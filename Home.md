@@ -81,3 +81,7 @@ Make sure to have the system configured with SSH before doing google authenticat
 
 Always check that connectivity is good on all devices before trying to complete deliverables 
 
+
+Helpful Links 
+
+https://www.freecodecamp.org/news/the-ultimate-guide-to-linux-creating-a-sudo-user/
