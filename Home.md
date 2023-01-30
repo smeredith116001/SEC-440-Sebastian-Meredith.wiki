@@ -75,3 +75,9 @@ set high-availability vrrp group int priority '100' (Priority is set based on wh
 
 set high-availability vrrp group int vrid '10' (Make sure these are the same 
 
+Notes
+
+Make sure to have the system configured with SSH before doing google authenticator it can mess up somethings
+
+Always check that connectivity is good on all devices before trying to complete deliverables 
+
