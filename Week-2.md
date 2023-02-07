@@ -31,6 +31,9 @@ Keepalived Conf
 
 /etc/keepalived/keepalived.conf CONFIG
 
+![image](https://user-images.githubusercontent.com/63372239/217145400-19790f5c-54a9-4fdd-b988-a8c90089c912.png)
+
+
 apt-get install keepalive -y 
 
 vrrp_instance VI_1 {
@@ -65,6 +68,9 @@ HAPROXY Conf
 apt install haproxy 
 
 /etc/haproxy/haproxy.conf/ CONFIG
+
+![image](https://user-images.githubusercontent.com/63372239/217145346-e73f2172-4716-4636-b956-1150f1ca74af.png)
+
 
 
 defaults
