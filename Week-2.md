@@ -27,14 +27,16 @@ vrrp_instance VI_1 {
 
   advert_int 1
 
-  authentication {
+  authentication 
+{
 
     auth_type PASS
 
     auth_pass password
   }
 
-  virtual_ipaddress {
+  virtual_ipaddress 
+{
 
     10.0.6.10/24
   }
@@ -72,3 +74,7 @@ backend myservers
   server web02 10.0.5.101:80
 
 On both VYOS boxs 
+
+del nat destination rule 10 translation address
+
+set nat destination rule 10 translation address 10.0.6.10
