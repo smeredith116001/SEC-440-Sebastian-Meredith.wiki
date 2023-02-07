@@ -102,3 +102,8 @@ On both VYOS boxs
 del nat destination rule 10 translation address
 
 set nat destination rule 10 translation address 10.0.6.10
+
+
+HELPFUL LINKS 
+
+https://linuxhostsupport.com/blog/how-to-install-and-configure-haproxy-on-ubuntu-20-04/
