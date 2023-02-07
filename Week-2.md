@@ -8,6 +8,24 @@ Set up the load balancers on HA's
 
 Set up VYOS for OPT with Port forwarding and VRRP as well as another interface
 
+VRRP Config VYOS
+
+![image](https://user-images.githubusercontent.com/63372239/217144937-058773de-bb59-439b-8ce5-74d6e11b58a6.png)
+
+
+NAT 
+
+![image](https://user-images.githubusercontent.com/63372239/217145048-8cf70718-51ee-473d-87ad-13c9e419fdf0.png)
+
+PORT FORWARDING
+
+![image](https://user-images.githubusercontent.com/63372239/217145091-55d36b1c-86f6-40f6-aa78-92ad14b04502.png)
+
+Ubuntu Config
+
+![image](https://user-images.githubusercontent.com/63372239/217145205-33f22bdc-7cd6-4500-9ce6-531d2abb131f.png)
+
+
 
 Keepalived Conf 
 
