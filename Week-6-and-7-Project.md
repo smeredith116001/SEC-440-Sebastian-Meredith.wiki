@@ -4,8 +4,8 @@ Make sure ubuntu is configured correctly on all 3 boxes like so(PUT THEM IN THE 
 
 ClusterDB
 
-https://www.digitalocean.com/community/tutorials/how-to-configure-a-galera-cluster-with-mariadb-on-ubuntu-18-04-servers
+https://www.howtoforge.com/how-to-setup-mariadb-galera-cluster-on-ubuntu-20-04/#prerequisites
 
 I followed this guide for commands and I will show screenshots to fill in the gaps and talk about troubleshooting issues
 
-For the galera-4 dependency you need to install it manually or it wont work 
+For the galera-4 dependency you need to make sure you arent pulling any keys or repos just install normally
