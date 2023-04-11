@@ -9,3 +9,6 @@ Afterward, to install Windows Admin Center you need to find the installation pac
 How to setup remote desktop for WKS01
 
 ![image](https://user-images.githubusercontent.com/63372239/231222489-47cd323f-0585-457b-b932-7844fd03755e.png)
+
+Afterward in WAC make sure to allow Remote Desktop connections as well when logining in, Include the domain name in the user name ex: bob-adm@bob.local
+
