@@ -6,3 +6,6 @@ Join the other 2 onto the Domain and make sure to set the dns of the other serve
 
 Afterward, to install Windows Admin Center you need to find the installation package online and run the installer. Afterward, navigate to the page associated and then you are loaded in 
 
+How to setup remote desktop for WKS01
+
+![image](https://user-images.githubusercontent.com/63372239/231222489-47cd323f-0585-457b-b932-7844fd03755e.png)
