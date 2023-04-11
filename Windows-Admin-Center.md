@@ -4,7 +4,5 @@ Install ADDS on AD01 and make sure to set up a new forest with your domain name,
 
 Join the other 2 onto the Domain and make sure to set the dns of the other servers to the domain controller when trying to join the domain
 
-Afterward, to install Windows Admin Center you need to find the installation package online and run the installer. Afterward, navigate to the page 
-
-associated and then you are loaded in 
+Afterward, to install Windows Admin Center you need to find the installation package online and run the installer. Afterward, navigate to the page associated and then you are loaded in 
 
