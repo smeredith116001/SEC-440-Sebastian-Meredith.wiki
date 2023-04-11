@@ -1,0 +1,10 @@
+To get started on this lab get the AD01 FS01 and WK01 all configured with the correct IP and on the LAN, Set the timezone and the hostname
+
+Install ADDS on AD01 and make sure to set up a new forest with your domain name, After the domain the was created, Create A domain user
+
+Join the other 2 onto the Domain and make sure to set the dns of the other servers to the domain controller when trying to join the domain
+
+Afterward, to install Windows Admin Center you need to find the installation package online and run the installer. Afterward, navigate to the page 
+
+associated and then you are loaded in 
+
