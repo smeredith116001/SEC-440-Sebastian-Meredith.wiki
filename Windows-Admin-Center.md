@@ -12,3 +12,7 @@ How to setup remote desktop for WKS01
 
 Afterward in WAC make sure to allow Remote Desktop connections as well when logining in, Include the domain name in the user name ex: bob-adm@bob.local
 
+To add AD and DNS to WAC you need to go to settings and find the extensions page. Reload until the installed extensions go through and you should be able to find them there
+
+Afterward its simply clicking on the boxs, entering their settings page and doing the configuration from there 
+
