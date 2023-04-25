@@ -12,5 +12,8 @@ https://dev.to/mvinhas/how-to-apache-userdir-with-selinux-installed-2afk
 
 https://computingforgeeks.com/change-ssh-port-centos-rhel-fedora-with-selinux/
 
+https://www.digitalocean.com/community/tutorials/an-introduction-to-selinux-on-centos-7-part-3-users
+
+
 
 
