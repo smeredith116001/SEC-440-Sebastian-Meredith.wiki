@@ -12,7 +12,11 @@ https://dev.to/mvinhas/how-to-apache-userdir-with-selinux-installed-2afk
 
 https://computingforgeeks.com/change-ssh-port-centos-rhel-fedora-with-selinux/
 
+User managing 
+
 https://www.digitalocean.com/community/tutorials/an-introduction-to-selinux-on-centos-7-part-3-users
+
+https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/security-enhanced_linux/sect-security-enhanced_linux-confining_users-changing_the_default_mapping
 
 
 
